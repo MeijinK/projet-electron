@@ -1,0 +1,6 @@
+node_modules/
+dist/
+logs/*.log
+*.sqlite
+*.sqlite-journal
+.DS_Store

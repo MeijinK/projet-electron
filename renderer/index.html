@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:;"
+    />
+    <title>Caisse</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav id="nav" class="nav">
+      <button class="nav-item" data-view="products">Produits</button>
+      <button class="nav-item" data-view="new-sale">Nouvelle vente</button>
+      <button class="nav-item" data-view="history">Historique</button>
+      <button class="nav-item" data-view="export">Export</button>
+      <button class="nav-item" data-view="about">À propos</button>
+    </nav>
+
+    <main id="view" class="view"></main>
+
+    <div id="modal-root"></div>
+    <div id="toast" class="toast" hidden></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
